@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Seattle Consulting Group</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#1f2937;
+      line-height:1.6;
+    }
+
+    header{
+      background:#0f172a;
+      color:white;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:28px;
+      font-weight:bold;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#38bdf8;
+    }
+
+    .hero{
+      height:90vh;
+      background:linear-gradient(rgba(15,23,42,0.8), rgba(15,23,42,0.8)),
+      url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=2070&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      padding:0 10%;
+    }
+
+    .hero-content h2{
+      font-size:58px;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      max-width:800px;
+      margin:auto;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#38bdf8;
+      color:white;
+      padding:14px 30px;
+      border-radius:6px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0ea5e9;
+    }
+
+    section{
+      padding:80px 8%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:40px;
+      color:#0f172a;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:12px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#0284c7;
+    }
+
+    .partners{
+      background:#e2e8f0;
+      text-align:center;
+    }
+
+    .partner-logos{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:40px;
+      margin-top:40px;
+    }
+
+    .logo{
+      background:white;
+      padding:25px 40px;
+      border-radius:10px;
+      font-size:24px;
+      font-weight:bold;
+      box-shadow:0 3px 10px rgba(0,0,0,0.08);
+    }
+
+    .about{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:50px;
+      align-items:center;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:12px;
+    }
+
+    .contact{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+    }
+
+    .contact form{
+      max-width:600px;
+      margin:auto;
+      margin-top:40px;
+    }
+
+    .contact input,
+    .contact textarea{
+      width:100%;
+      padding:15px;
+      margin-bottom:20px;
+      border:none;
+      border-radius:6px;
+    }
+
+    .contact button{
+      border:none;
+      cursor:pointer;
+    }
+
+    footer{
+      background:#020617;
+      color:#94a3b8;
+      text-align:center;
+      padding:20px;
+    }
+
+    @media(max-width:900px){
+      .hero-content h2{
+        font-size:40px;
+      }
+
+      .about{
+        grid-template-columns:1fr;
+      }
+
+      nav{
+        display:none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Seattle Consulting Group</h1>
+
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#partners">Partners</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Enterprise Telecom Solutions for Modern Businesses</h2>
+
+      <p>
+        Seattle Consulting Group is a leading B2B telecom consulting and third-party
+        sales platform partnering with telecom giants like BSNL and Airtel to deliver
+        scalable SIP calling and enterprise broadband solutions.
+      </p>
+
+      <a href="#contact" class="btn">Get Enterprise Solutions</a>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="section-title">
+      <h2>Our Services</h2>
+    </div>
+
+    <div class="services">
+
+      <div class="card">
+        <h3>SIP Calling Solutions</h3>
+        <p>
+          Secure, high-quality SIP trunking solutions designed for enterprises,
+          call centers, and growing businesses.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Enterprise Broadband</h3>
+        <p>
+          Dedicated leased lines and enterprise-grade internet connectivity
+          powered through strategic telecom partnerships.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>B2B Telecom Consulting</h3>
+        <p>
+          We help businesses choose, implement, and optimize telecom
+          infrastructure for efficiency and scalability.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Cloud Communication</h3>
+        <p>
+          Advanced VoIP and cloud-based communication systems tailored for
+          modern enterprise operations.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Call Center Infrastructure</h3>
+        <p>
+          End-to-end setup for inbound and outbound call center operations
+          with enterprise telecom integration.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Managed Telecom Services</h3>
+        <p>
+          Continuous support, monitoring, and management of enterprise telecom
+          systems for uninterrupted operations.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="partners" class="partners">
+
+    <div class="section-title">
+      <h2>Strategic Telecom Partners</h2>
+    </div>
+
+    <div class="partner-logos">
+      <div class="logo">BSNL</div>
+      <div class="logo">Airtel</div>
+      <div class="logo">Enterprise Clients</div>
+    </div>
+
+  </section>
+
+  <section id="about">
+
+    <div class="about">
+
+      <div>
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop" alt="Business Meeting">
+      </div>
+
+      <div>
+        <h2>About Seattle Consulting Group</h2>
+
+        <p style="margin-top:20px;">
+          Seattle Consulting Group specializes in enterprise telecom solutions
+          and B2B sales partnerships. We bridge the gap between telecom providers
+          and businesses by delivering reliable SIP communication systems,
+          enterprise broadband, and scalable digital infrastructure.
+        </p>
+
+        <p style="margin-top:20px;">
+          Our expertise lies in helping enterprises optimize communication,
+          reduce costs, and scale operations through strategic telecom deployment.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="contact" class="contact">
+
+    <div class="section-title">
+      <h2 style="color:white;">Contact Us</h2>
+    </div>
+
+    <p>
+      Partner with Seattle Consulting Group for enterprise telecom transformation.
+    </p>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Business Email" required>
+
+      <input type="text" placeholder="Company Name">
+
+      <textarea rows="6" placeholder="Tell us about your telecom requirements"></textarea>
+
+      <button class="btn">Submit Inquiry</button>
+    </form>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Seattle Consulting Group. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
